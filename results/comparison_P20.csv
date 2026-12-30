@@ -1,0 +1,10 @@
+periods,scenarios,method,objective,gap,iterations,seconds
+20,100,extensive form,969279.42,3.6e-16,,0.18
+20,100,multi-cut,969279.42,0.0e+00,46,0.70
+20,100,single-cut,969279.43,3.1e-08,621,6.35
+20,200,extensive form,928974.78,0.0e+00,,0.41
+20,200,multi-cut,928974.78,0.0e+00,51,1.58
+20,200,single-cut,928975.46,8.9e-07,670,13.55
+20,500,extensive form,913420.62,0.0e+00,,1.03
+20,500,multi-cut,913420.62,1.5e-15,52,4.24
+20,500,single-cut,913421.02,5.8e-07,660,33.61
